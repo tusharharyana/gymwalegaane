@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 370" fill="none">
+<defs>
+<radialGradient id="bg"><stop stop-color="#424b22"/><stop offset="1" stop-color="#151711"/></radialGradient>
+<linearGradient id="metal" x2=".8" y2="1"><stop stop-color="#777d66"/><stop offset=".22" stop-color="#33372b"/><stop offset=".51" stop-color="#161912"/><stop offset=".8" stop-color="#3b402d"/><stop offset="1" stop-color="#171a13"/></linearGradient>
+<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#efffa0"/><stop offset=".25" stop-color="#c6ff00"/><stop offset=".6" stop-color="#647b10"/><stop offset="1" stop-color="#b4e600"/></linearGradient>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" stroke="#c6ff00" stroke-opacity=".12"/></pattern>
+<filter id="shadow"><feGaussianBlur stdDeviation="10"/></filter>
+</defs>
+<path fill="url(#bg)" d="M0 0h700v370H0z"/><path fill="url(#grid)" d="M0 0h700v370H0z"/>
+<g stroke="#c6ff00" opacity=".22"><path d="M90 370 380 0M125 370 415 0M160 370 450 0M195 370 485 0M230 370 520 0"/><circle cx="453" cy="175" r="213"/><circle cx="453" cy="175" r="232"/></g>
+<ellipse cx="462" cy="341" rx="178" ry="20" fill="#080808" opacity=".8" filter="url(#shadow)"/>
+<g transform="translate(452 174) rotate(-24) scale(.82 1)">
+<circle cx="18" cy="12" r="161" fill="#10120d" stroke="#505744" stroke-width="5"/>
+<circle r="160" fill="url(#metal)" stroke="#777e60" stroke-width="3"/>
+<circle r="151" stroke="url(#rim)" stroke-width="4"/>
+<circle r="143" stroke="#10130c" stroke-width="8"/>
+<circle r="137" stroke="#525943" stroke-width="2"/>
+<g fill="#10120d" stroke="#62694e" stroke-width="3">
+<path d="M-39-111 Q0-128 39-111 L29-77 Q0-87-29-77Z"/>
+<path d="M-39-111 Q0-128 39-111 L29-77 Q0-87-29-77Z" transform="rotate(90)"/>
+<path d="M-39-111 Q0-128 39-111 L29-77 Q0-87-29-77Z" transform="rotate(180)"/>
+<path d="M-39-111 Q0-128 39-111 L29-77 Q0-87-29-77Z" transform="rotate(270)"/>
+</g>
+<circle r="66" stroke="#22261a" stroke-width="5"/><circle r="58" stroke="#70785a" stroke-width="2"/>
+<circle r="29" fill="#0b0d08" stroke="url(#rim)" stroke-width="5"/><circle cx="5" cy="2" r="20" fill="#1f2417"/>
+<g fill="#c6ff00" font-family="Arial,sans-serif" font-weight="900" text-anchor="middle"><text x="0" y="-55" font-size="14" letter-spacing="3">POWER</text><text x="0" y="53" font-size="13" letter-spacing="2">20 KG</text></g>
+</g>
+<g fill="#c6ff00"><path d="M610 45h30v2h-30zM625 31h2v30h-2z"/><circle cx="267" cy="284" r="3"/></g>
+</svg>
